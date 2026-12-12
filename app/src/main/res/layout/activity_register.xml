@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="25dp"
+    android:background="#FFF8F1">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍔"
+        android:textSize="55sp"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aramıza Hoş Geldin!"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:textColor="#D84315"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lezzet Kapında ailesine katıl."
+        android:textSize="15sp"
+        android:textColor="#666666"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="25dp"/>
+
+    <EditText
+        android:id="@+id/edtName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Ad Soyad"
+        android:inputType="textPersonName"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/edtRegisterEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="E-posta adresi"
+        android:inputType="textEmailAddress"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/edtPhone"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Telefon numarası"
+        android:inputType="phone"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/edtRegisterPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Şifre"
+        android:inputType="textPassword"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/edtPasswordAgain"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Şifre tekrar"
+        android:inputType="textPassword"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnRegisterSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Kayıt Ol"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E64A19"
+        android:layout_marginTop="25dp"/>
+
+</LinearLayout>
