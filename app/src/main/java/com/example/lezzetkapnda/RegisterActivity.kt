@@ -23,9 +23,9 @@ class RegisterActivity : AppCompatActivity() {
 
         btnRegister.setOnClickListener {
 
-            val nameText = name.text.toString()
-            val emailText = email.text.toString()
-            val phoneText = phone.text.toString()
+            val nameText = name.text.toString().trim()
+            val emailText = email.text.toString().trim()
+            val phoneText = phone.text.toString().trim()
             val passwordText = password.text.toString()
             val passwordAgainText = passwordAgain.text.toString()
 
@@ -33,6 +33,7 @@ class RegisterActivity : AppCompatActivity() {
                 phoneText.isEmpty() || passwordText.isEmpty() ||
                 passwordAgainText.isEmpty()
             ) {
+
                 Toast.makeText(
                     this,
                     "Lütfen tüm alanları doldurun",
@@ -40,6 +41,7 @@ class RegisterActivity : AppCompatActivity() {
                 ).show()
 
             } else if (passwordText != passwordAgainText) {
+
                 Toast.makeText(
                     this,
                     "Şifreler birbiriyle uyuşmuyor",
@@ -47,13 +49,28 @@ class RegisterActivity : AppCompatActivity() {
                 ).show()
 
             } else {
+
+                // Kullanıcı bilgilerini telefona kaydediyoruz.
+                val sharedPreferences = getSharedPreferences(
+                    "KullaniciBilgileri",
+                    MODE_PRIVATE
+                )
+
+                sharedPreferences.edit()
+                    .putString("ad", nameText)
+                    .putString("email", emailText)
+                    .putString("telefon", phoneText)
+                    .putString("sifre", passwordText)
+                    .apply()
+
                 Toast.makeText(
                     this,
-                    "Kayıt başarılı!",
-                    Toast.LENGTH_SHORT
+                    "Kayıt başarılı! Şimdi giriş yapabilirsin.",
+                    Toast.LENGTH_LONG
                 ).show()
 
-                val intent = Intent(this, HomeActivity::class.java)
+                // Giriş ekranına geçiyoruz.
+                val intent = Intent(this, LoginActivity::class.java)
                 startActivity(intent)
                 finish()
             }

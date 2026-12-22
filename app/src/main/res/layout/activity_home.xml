@@ -1,232 +1,236 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFF8F1"
-    android:fillViewport="true">
+    android:orientation="vertical"
+    android:background="#FFF7F0">
 
-    <LinearLayout
+    <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="20dp">
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
 
-        <!-- Üst karşılama alanı -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Lezzet Kapında 🍔"
-            android:textColor="#D84315"
-            android:textSize="28sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Merhaba! Bugün ne yemek istersin?"
-            android:textColor="#666666"
-            android:textSize="16sp" />
-
-        <!-- Arama alanı -->
-        <EditText
-            android:id="@+id/edtSearch"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:layout_marginTop="22dp"
-            android:background="#FFFFFF"
-            android:hint="🔍 Yemek veya restoran ara..."
-            android:padding="12dp"
-            android:inputType="text" />
-
-        <!-- Sepetim butonu -->
-        <Button
-            android:id="@+id/btnOpenCart"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:layout_marginTop="15dp"
-            android:backgroundTint="#D84315"
-            android:text="🛒 Sepetim"
-            android:textColor="#FFFFFF"
-            android:textSize="17sp" />
-
-        <!-- Kategoriler -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:text="Kategoriler"
-            android:textColor="#333333"
-            android:textSize="22sp"
-            android:textStyle="bold" />
-
-        <HorizontalScrollView
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="15dp"
-            android:scrollbars="none">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <LinearLayout
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:gravity="center_vertical"
                 android:orientation="horizontal">
 
                 <TextView
-                    android:layout_width="95dp"
-                    android:layout_height="85dp"
-                    android:background="#FFE2CC"
-                    android:gravity="center"
-                    android:text="🍔&#10;Burger"
-                    android:textSize="17sp" />
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Lezzet Kapında"
+                    android:textColor="#3B160B"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
 
                 <TextView
-                    android:layout_width="95dp"
-                    android:layout_height="85dp"
-                    android:layout_marginStart="10dp"
-                    android:background="#FFE2CC"
-                    android:gravity="center"
-                    android:text="🍕&#10;Pizza"
-                    android:textSize="17sp" />
-
-                <TextView
-                    android:layout_width="95dp"
-                    android:layout_height="85dp"
-                    android:layout_marginStart="10dp"
-                    android:background="#FFE2CC"
-                    android:gravity="center"
-                    android:text="🥙&#10;Döner"
-                    android:textSize="17sp" />
-
-                <TextView
-                    android:layout_width="95dp"
-                    android:layout_height="85dp"
-                    android:layout_marginStart="10dp"
-                    android:background="#FFE2CC"
-                    android:gravity="center"
-                    android:text="🍰&#10;Tatlı"
-                    android:textSize="17sp" />
-
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="#FFE5D2"
+                    android:padding="10dp"
+                    android:text="📍 Konumum"
+                    android:textColor="#9C3B13"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
             </LinearLayout>
-        </HorizontalScrollView>
 
-        <!-- Popüler yemekler -->
+            <TextView
+                android:id="@+id/txtWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Merhaba! Bugün ne yemek istersin?"
+                android:textColor="#806B62"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="155dp"
+                android:layout_marginTop="18dp"
+                android:contentDescription="Kampanya"
+                android:scaleType="centerCrop"
+                android:src="@drawable/kampanya_banner" />
+
+            <EditText
+                android:id="@+id/edtSearch"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="16dp"
+                android:background="#FFFFFF"
+                android:hint="⌕  Yemek veya restoran ara..."
+                android:inputType="text"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:singleLine="true"
+                android:textColor="#3B160B"
+                android:textColorHint="#9A8C85"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnOpenCart"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#F45B0B"
+                android:text="🛒  Sepetimi Görüntüle"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Kategoriler"
+                android:textColor="#3B160B"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/categoryBurger"
+                        android:layout_width="100dp"
+                        android:layout_height="85dp"
+                        android:background="#FFE2C8"
+                        android:gravity="center"
+                        android:text="🍔\nBurger"
+                        android:textColor="#3B160B"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/categoryPizza"
+                        android:layout_width="100dp"
+                        android:layout_height="85dp"
+                        android:layout_marginStart="10dp"
+                        android:background="#FFE2C8"
+                        android:gravity="center"
+                        android:text="🍕\nPizza"
+                        android:textColor="#3B160B"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/categoryDoner"
+                        android:layout_width="100dp"
+                        android:layout_height="85dp"
+                        android:layout_marginStart="10dp"
+                        android:background="#FFE2C8"
+                        android:gravity="center"
+                        android:text="🥙\nDöner"
+                        android:textColor="#3B160B"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/categoryDessert"
+                        android:layout_width="100dp"
+                        android:layout_height="85dp"
+                        android:layout_marginStart="10dp"
+                        android:background="#FFE2C8"
+                        android:gravity="center"
+                        android:text="🍰\nTatlı"
+                        android:textColor="#3B160B"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/txtCategoryTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:text="Popüler Yemekler"
+                android:textColor="#3B160B"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtNoResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="center"
+                android:text="Aradığınız ürün bulunamadı."
+                android:textColor="#806B62"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/productContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:background="#FFFFFF"
+        android:gravity="center"
+        android:orientation="horizontal">
+
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:text="Popüler Yemekler"
-            android:textColor="#333333"
-            android:textSize="22sp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⌂\nAna Sayfa"
+            android:textColor="#F45B0B"
+            android:textSize="13sp"
             android:textStyle="bold" />
 
-        <!-- Burger kartı -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="15dp"
-            android:background="#FFFFFF"
-            android:orientation="vertical"
-            android:padding="16dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="◇\nKeşfet"
+            android:textColor="#604C43"
+            android:textSize="13sp" />
 
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="110dp"
-                android:background="#FFE2CC"
-                android:gravity="center"
-                android:text="🍔"
-                android:textSize="65sp" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="🛒\nSepetim"
+            android:textColor="#604C43"
+            android:textSize="13sp" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="Cheeseburger"
-                android:textColor="#333333"
-                android:textSize="20sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="5dp"
-                android:text="⭐ 4.8  •  25-30 dk"
-                android:textColor="#777777"
-                android:textSize="14sp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:text="180 TL"
-                android:textColor="#D84315"
-                android:textSize="20sp"
-                android:textStyle="bold" />
-
-            <Button
-                android:id="@+id/btnAddBurger"
-                android:layout_width="match_parent"
-                android:layout_height="50dp"
-                android:layout_marginTop="8dp"
-                android:backgroundTint="#E64A19"
-                android:text="Sepete Ekle"
-                android:textColor="#FFFFFF" />
-
-        </LinearLayout>
-
-        <!-- Pizza kartı -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="18dp"
-            android:background="#FFFFFF"
-            android:orientation="vertical"
-            android:padding="16dp">
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="110dp"
-                android:background="#FFE2CC"
-                android:gravity="center"
-                android:text="🍕"
-                android:textSize="65sp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="Karışık Pizza"
-                android:textColor="#333333"
-                android:textSize="20sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="5dp"
-                android:text="⭐ 4.9  •  30-35 dk"
-                android:textColor="#777777"
-                android:textSize="14sp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:text="220 TL"
-                android:textColor="#D84315"
-                android:textSize="20sp"
-                android:textStyle="bold" />
-
-            <Button
-                android:id="@+id/btnAddPizza"
-                android:layout_width="match_parent"
-                android:layout_height="50dp"
-                android:layout_marginTop="8dp"
-                android:backgroundTint="#E64A19"
-                android:text="Sepete Ekle"
-                android:textColor="#FFFFFF" />
-
-        </LinearLayout>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="♙\nProfil"
+            android:textColor="#604C43"
+            android:textSize="13sp" />
 
     </LinearLayout>
 
-</ScrollView>
+</LinearLayout>

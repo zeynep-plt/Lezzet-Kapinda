@@ -1,85 +1,115 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:gravity="center"
-    android:padding="28dp"
-    android:background="#FFF8F1">
+    android:background="#FFF8F1"
+    android:fillViewport="true">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="🍔"
-        android:textSize="65sp"
-        android:layout_marginBottom="15dp"/>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Tekrar Hoş Geldin!"
-        android:textSize="27sp"
-        android:textStyle="bold"
-        android:textColor="#D84315"/>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Lezzet Kapında hesabına giriş yap."
-        android:textSize="15sp"
-        android:textColor="#666666"
-        android:layout_marginTop="10dp"
-        android:layout_marginBottom="35dp"/>
-
-    <EditText
-        android:id="@+id/edtEmail"
+    <LinearLayout
+        android:id="@+id/main"
         android:layout_width="match_parent"
-        android:layout_height="58dp"
-        android:hint="E-posta adresin"
-        android:inputType="textEmailAddress"
-        android:padding="15dp"
-        android:backgroundTint="#D84315"/>
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp">
 
-    <EditText
-        android:id="@+id/edtPassword"
-        android:layout_width="match_parent"
-        android:layout_height="58dp"
-        android:hint="Şifren"
-        android:inputType="textPassword"
-        android:padding="15dp"
-        android:layout_marginTop="15dp"
-        android:backgroundTint="#D84315"/>
+        <ImageView
+            android:layout_width="220dp"
+            android:layout_height="160dp"
+            android:src="@drawable/burger"
+            android:scaleType="centerCrop"
+            android:contentDescription="Lezzetli burger görseli"
+            android:layout_marginBottom="20dp"/>
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Şifremi Unuttum"
-        android:textColor="#D84315"
-        android:textSize="14sp"
-        android:layout_gravity="end"
-        android:layout_marginTop="15dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lezzet Kapında"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#D84315"/>
 
-    <Button
-        android:id="@+id/btnLoginSubmit"
-        android:layout_width="match_parent"
-        android:layout_height="58dp"
-        android:text="Giriş Yap"
-        android:textSize="17sp"
-        android:textStyle="bold"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#E64A19"
-        android:layout_marginTop="30dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lezzet dolu bir dünyaya hoş geldin!"
+            android:textSize="15sp"
+            android:textColor="#777777"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="38dp"/>
 
-    <TextView
-        android:id="@+id/txtGoRegister"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hesabın yok mu? Kayıt Ol"
-        android:textColor="#D84315"
-        android:textSize="15sp"
-        android:layout_marginTop="25dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tekrar Hoş Geldin!"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#3E2723"/>
 
-</LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hesabına giriş yap ve siparişini oluşturmaya başla."
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"/>
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="E-posta adresin"
+            android:inputType="textEmailAddress"
+            android:padding="15dp"
+            android:textColor="#3E2723"
+            android:textColorHint="#999999"
+            android:backgroundTint="#E64A19"/>
+
+        <EditText
+            android:id="@+id/edtPassword"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Şifren"
+            android:inputType="textPassword"
+            android:padding="15dp"
+            android:layout_marginTop="18dp"
+            android:textColor="#3E2723"
+            android:textColorHint="#999999"
+            android:backgroundTint="#E64A19"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Şifremi Unuttum"
+            android:textColor="#D84315"
+            android:textSize="14sp"
+            android:layout_gravity="end"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnLoginSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Giriş Yap"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E64A19"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:id="@+id/txtGoRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hesabın yok mu? Kayıt Ol"
+            android:textColor="#D84315"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
