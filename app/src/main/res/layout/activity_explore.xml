@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF7F0"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Keşfet"
+        android:textColor="#3B160B"
+        android:textSize="27sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edtExploreSearch"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="18dp"
+        android:background="#FFFFFF"
+        android:hint="⌕  Yemek ara..."
+        android:paddingStart="15dp"
+        android:singleLine="true"
+        android:inputType="text"
+        android:textColor="#3B160B"
+        android:textColorHint="#9A8C85" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAll"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="Tümü"
+                android:textAllCaps="false"
+                android:backgroundTint="#F45B0B"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnBurger"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:layout_marginStart="6dp"
+                android:text="Burger"
+                android:textAllCaps="false"
+                android:backgroundTint="#FFE5D2"
+                android:textColor="#3B160B" />
+
+            <Button
+                android:id="@+id/btnPizza"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:layout_marginStart="6dp"
+                android:text="Pizza"
+                android:textAllCaps="false"
+                android:backgroundTint="#FFE5D2"
+                android:textColor="#3B160B" />
+
+            <Button
+                android:id="@+id/btnDoner"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:layout_marginStart="6dp"
+                android:text="Döner"
+                android:textAllCaps="false"
+                android:backgroundTint="#FFE5D2"
+                android:textColor="#3B160B" />
+
+            <Button
+                android:id="@+id/btnDessert"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:layout_marginStart="6dp"
+                android:text="Tatlı"
+                android:textAllCaps="false"
+                android:backgroundTint="#FFE5D2"
+                android:textColor="#3B160B" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/txtExploreTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Tüm Ürünler"
+        android:textColor="#3B160B"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtExploreNoResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="Ürün bulunamadı."
+        android:textColor="#806B62"
+        android:visibility="gone" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/exploreProductContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </ScrollView>
+
+</LinearLayout>

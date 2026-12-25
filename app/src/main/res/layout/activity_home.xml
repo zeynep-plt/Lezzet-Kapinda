@@ -6,6 +6,7 @@
     android:background="#FFF7F0">
 
     <ScrollView
+        android:id="@+id/homeScrollView"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
@@ -110,48 +111,68 @@
                     <TextView
                         android:id="@+id/categoryBurger"
                         android:layout_width="100dp"
-                        android:layout_height="85dp"
-                        android:background="#FFE2C8"
-                        android:gravity="center"
-                        android:text="🍔\nBurger"
-                        android:textColor="#3B160B"
-                        android:textSize="16sp"
+                        android:layout_height="105dp"
+                        android:background="@drawable/burger_kategori_yeni"
+                        android:gravity="bottom|center_horizontal"
+                        android:paddingBottom="8dp"
+                        android:shadowColor="#CC000000"
+                        android:shadowDx="1"
+                        android:shadowDy="1"
+                        android:shadowRadius="5"
+                        android:text="Burger"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:id="@+id/categoryPizza"
                         android:layout_width="100dp"
-                        android:layout_height="85dp"
+                        android:layout_height="105dp"
                         android:layout_marginStart="10dp"
-                        android:background="#FFE2C8"
-                        android:gravity="center"
-                        android:text="🍕\nPizza"
-                        android:textColor="#3B160B"
-                        android:textSize="16sp"
+                        android:background="@drawable/pizza_kategori_yeni"
+                        android:gravity="bottom|center_horizontal"
+                        android:paddingBottom="8dp"
+                        android:shadowColor="#CC000000"
+                        android:shadowDx="1"
+                        android:shadowDy="1"
+                        android:shadowRadius="5"
+                        android:text="Pizza"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:id="@+id/categoryDoner"
                         android:layout_width="100dp"
-                        android:layout_height="85dp"
+                        android:layout_height="105dp"
                         android:layout_marginStart="10dp"
-                        android:background="#FFE2C8"
-                        android:gravity="center"
-                        android:text="🥙\nDöner"
-                        android:textColor="#3B160B"
-                        android:textSize="16sp"
+                        android:background="@drawable/doner_kategori_yeni"
+                        android:gravity="bottom|center_horizontal"
+                        android:paddingBottom="8dp"
+                        android:shadowColor="#CC000000"
+                        android:shadowDx="1"
+                        android:shadowDy="1"
+                        android:shadowRadius="5"
+                        android:text="Döner"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:id="@+id/categoryDessert"
                         android:layout_width="100dp"
-                        android:layout_height="85dp"
+                        android:layout_height="105dp"
                         android:layout_marginStart="10dp"
-                        android:background="#FFE2C8"
-                        android:gravity="center"
-                        android:text="🍰\nTatlı"
-                        android:textColor="#3B160B"
-                        android:textSize="16sp"
+                        android:background="@drawable/tatli_kategori_yeni"
+                        android:gravity="bottom|center_horizontal"
+                        android:paddingBottom="8dp"
+                        android:shadowColor="#CC000000"
+                        android:shadowDx="1"
+                        android:shadowDy="1"
+                        android:shadowRadius="5"
+                        android:text="Tatlı"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
                         android:textStyle="bold" />
 
                 </LinearLayout>
@@ -189,12 +210,14 @@
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="58dp"
+        android:layout_height="62dp"
         android:background="#FFFFFF"
         android:gravity="center"
+        android:elevation="8dp"
         android:orientation="horizontal">
 
         <TextView
+            android:id="@+id/navHome"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -202,34 +225,45 @@
             android:text="⌂\nAna Sayfa"
             android:textColor="#F45B0B"
             android:textSize="13sp"
-            android:textStyle="bold" />
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true" />
 
         <TextView
+            android:id="@+id/navExplore"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:gravity="center"
             android:text="◇\nKeşfet"
             android:textColor="#604C43"
-            android:textSize="13sp" />
+            android:textSize="13sp"
+            android:clickable="true"
+            android:focusable="true" />
 
         <TextView
+            android:id="@+id/navCart"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:gravity="center"
             android:text="🛒\nSepetim"
             android:textColor="#604C43"
-            android:textSize="13sp" />
+            android:textSize="13sp"
+            android:clickable="true"
+            android:focusable="true" />
 
         <TextView
+            android:id="@+id/navProfile"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:gravity="center"
             android:text="♙\nProfil"
             android:textColor="#604C43"
-            android:textSize="13sp" />
+            android:textSize="13sp"
+            android:clickable="true"
+            android:focusable="true" />
 
     </LinearLayout>
 

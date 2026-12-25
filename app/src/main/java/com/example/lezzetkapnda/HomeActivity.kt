@@ -4,12 +4,12 @@ import android.content.Intent
 import android.os.Bundle
 import android.text.Editable
 import android.text.TextWatcher
-import android.view.Gravity
 import android.view.View
 import android.widget.Button
 import android.widget.EditText
 import android.widget.ImageView
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
@@ -25,7 +25,6 @@ class HomeActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
         setContentView(R.layout.activity_home)
 
         val sharedPreferences = getSharedPreferences(
@@ -60,6 +59,22 @@ class HomeActivity : AppCompatActivity() {
 
         findViewById<TextView>(R.id.categoryDessert).setOnClickListener {
             selectCategory("Tatlı")
+        }
+
+        findViewById<TextView>(R.id.navHome).setOnClickListener {
+            findViewById<ScrollView>(R.id.homeScrollView).smoothScrollTo(0, 0)
+        }
+
+        findViewById<TextView>(R.id.navExplore).setOnClickListener {
+            startActivity(Intent(this, ExploreActivity::class.java))
+        }
+
+        findViewById<TextView>(R.id.navCart).setOnClickListener {
+            startActivity(Intent(this, CartActivity::class.java))
+        }
+
+        findViewById<TextView>(R.id.navProfile).setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
         }
 
         val edtSearch = findViewById<EditText>(R.id.edtSearch)
@@ -173,6 +188,7 @@ class HomeActivity : AppCompatActivity() {
             addButton.text = "🛒 Sepete Ekle"
             addButton.isAllCaps = false
             addButton.setTextColor(android.graphics.Color.WHITE)
+
             addButton.backgroundTintList =
                 android.content.res.ColorStateList.valueOf(
                     android.graphics.Color.rgb(244, 91, 11)
